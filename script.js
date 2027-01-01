@@ -84,7 +84,7 @@ function readName(key) {
   return [...name].slice(0, 20).join("");
 }
 
-const friend = "Dear Sir/Madam";
+const friend = "KLE BCA FAMILY❤️";
 const sender = "Iranna Mali";
 
 function getHeading() {
